@@ -7,6 +7,6 @@ A collection of Tidal-Codes from various live performances
 
 - [x] Covers -- covers of pop music, assorted 
 
-- [] ?? Anything else you want me to add ?? 
+- [ ] ?? Anything else you want me to add ?? 
 
 
